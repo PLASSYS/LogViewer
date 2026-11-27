@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyInstaller
+build/
+dist/
+*.manifest
+*.spec
+
+# IDE & OS
+.vscode/
+.idea/
+Thumbs.db
+*.DS_Store
+
+.proj/

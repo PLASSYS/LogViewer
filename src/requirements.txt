@@ -1,0 +1,12 @@
+# Plassys Log Viewer — runtime dependencies
+# Installation: pip install -r requirements.txt
+#
+# ⚠ Do not install PyQt6 and PySide6 in the same environment.
+
+PyQt6>=6.4
+matplotlib>=3.7
+numpy>=1.24
+openpyxl>=3.1      # XLSX export
+
+# Build tool (optional, not required at run time):
+# pyinstaller>=6.0
